@@ -8,6 +8,20 @@ Related: `1-Me-NextStep.txt`, `2-Me-DayWeekPlan.txt`, `2 Strategic Plans/Stephen
 
 ---
 
+## Week of 14 Dec 2026 (FY27 Q2)
+
+*Plan recorded Mon 14 Dec. The weeks from 2 Nov to 11 Dec are not recorded here.*
+
+### Plan for this week (14-18 Dec)
+1. Review work, and summarize it: Energy GP (review and summarize); Asami; Phil
+2. PhD application (higher priority): think what to do first
+3. Job applications (lower priority): check and apply
+4. Admin: book bus to Tulum; pay
+5. Mandatory learning
+6. People: Sebastian, etc.
+
+---
+
 ## Week of 26 Oct 2026 (FY27 Q2, Wk5) -> plans for week of 2 Nov (Wk6)
 
 ### Boss update
